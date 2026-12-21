@@ -29,11 +29,11 @@ Built through UF IEEE Open Project Space.
 ## Hardware
 
 - Arduino Uno R3
-- 4 LEDs (red, blue, yellow, green) with current-limiting resistors [value: TBD]
+- 4 LEDs (red, blue, yellow, green) with current-limiting resistors 220 ohms
 - 4 pushbuttons
 - Passive buzzer
 - 1602A 16x2 character LCD (16-pin parallel interface)
-- Potentiometer for LCD contrast [value: TBD]
+- Potentiometer for LCD contrast 
 - 220 Ω resistor for the LCD backlight
 - Breadboard and jumper wires
 
